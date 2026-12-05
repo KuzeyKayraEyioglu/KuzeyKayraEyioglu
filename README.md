@@ -157,8 +157,8 @@ An experimental AI architecture focused on memory, reasoning, goals, emotions an
          width="48%">
   </a>
 
-  <a href="./certificates/[BETA]_Data_Center_Foundations">
-    <img src="./certificates/[BETA]_Data_Center_Foundations.png"
+  <a href="./certificates/BETA_Data_Center_Foundations">
+    <img src="./certificates/BETA_Data_Center_Foundations.png"
          alt="[BETA] Data Center Foundations"
          width="48%">
   </a>
