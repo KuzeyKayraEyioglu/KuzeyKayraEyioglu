@@ -150,6 +150,18 @@ An experimental AI architecture focused on memory, reasoning, goals, emotions an
          alt="Data Science Essentials with Python"
          width="48%">
   </a>
+
+  <a href="./certificates/AP Cybersecurity">
+    <img src="./certificates/AP Cybersecurity.png"
+         alt="AP Cybersecurity"
+         width="48%">
+  </a>
+
+  <a href="./certificates/[BETA] Data Center Foundations">
+    <img src="./certificates/[BETA] Data Center Foundations.png"
+         alt="[BETA] Data Center Foundations"
+         width="48%">
+  </a>
 </p>
 
 <p align="center">
