@@ -11,6 +11,12 @@
 ### 🏠 [Blender Procedural Room Generator](https://github.com/KuzeyKayraEyioglu/blender-procedural-room-generator)
 A Blender add-on for generating editable procedural rooms with roofs, openings, doors, lighting and materials.
 
+### 🧩 Doodle Siege: Draw the Path
+A hand-drawn mobile puzzle game built with HTML, where you draw a path through tower rooms, defeat weaker stick-figure enemies and grow your power, with weapons, a shop, an endless tower mode and an upcoming Google Play release.
+
+### 🌆 ProjectNoir
+An open-city sandbox built with HTML/WebGL, featuring a living city with enterable buildings, metro and vehicles, hand-made low-poly Blender assets, cross-platform multiplayer and a built-in level editor.
+
 ### 🎮 CapsuleArena
 A fast-paced multiplayer FPS built with Unity, featuring tactical combat, optimized environments, custom assets and competitive game modes.
 
